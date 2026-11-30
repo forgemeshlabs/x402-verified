@@ -1,7 +1,7 @@
 {
   "version": 2,
   "program": "x402",
-  "generated_at": "2026-11-23T13:15:04.744Z",
+  "generated_at": "2026-11-30T05:30:29.904Z",
   "score_spec": "2.0",
   "disclaimer": "x402 Verified by ForgeMesh is an independent ForgeMesh program. It is not an x402 Foundation or Coinbase certification, endorsement, or official program. A listing records checks and a settled payment at a point in time; it is not a warranty or guarantee.",
   "marks": {
@@ -176,14 +176,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "7/7 recent probe runs passed",
+          "check": "8/8 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 124 ms",
+          "check": "latest response 152 ms",
           "ok": true
         },
         {
@@ -372,9 +372,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:24.005Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 152,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:28.382Z",
+      "last_probe": "2026-11-30T05:30:24.005Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -461,14 +476,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "7/7 recent probe runs passed",
+          "check": "8/8 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 152 ms",
+          "check": "latest response 161 ms",
           "ok": true
         },
         {
@@ -657,9 +672,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:25.111Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 161,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:29.567Z",
+      "last_probe": "2026-11-30T05:30:25.111Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -759,14 +789,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "5/5 recent probe runs passed",
+          "check": "6/6 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 398 ms",
+          "check": "latest response 418 ms",
           "ok": true
         },
         {
@@ -925,9 +955,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:27.973Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 418,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:32.727Z",
+      "last_probe": "2026-11-30T05:30:27.973Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -1055,7 +1100,7 @@
           "dimension": "reliability",
           "points": 4,
           "max": 6,
-          "check": "latest response 1241 ms",
+          "check": "latest response 1479 ms",
           "ok": false
         },
         {
@@ -1140,21 +1185,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-10-07T19:41:07.337Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 723,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-10-14T12:24:27.113Z",
           "pass": true,
@@ -1259,9 +1289,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:16.602Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 1479,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:23.336Z",
+      "last_probe": "2026-11-30T05:30:16.602Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -1378,14 +1423,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "1/1 recent probe runs passed",
+          "check": "2/2 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 341 ms",
+          "check": "latest response 284 ms",
           "ok": true
         },
         {
@@ -1484,9 +1529,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:06.591Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": false,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 284,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T13:15:03.118Z",
+      "last_probe": "2026-11-30T05:30:06.591Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -1577,14 +1637,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "6/6 recent probe runs passed",
+          "check": "7/7 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 364 ms",
+          "check": "latest response 295 ms",
           "ok": true
         },
         {
@@ -1758,9 +1818,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:25.762Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 295,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:30.278Z",
+      "last_probe": "2026-11-30T05:30:25.762Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -1863,14 +1938,14 @@
           "dimension": "reliability",
           "points": 12,
           "max": 14,
-          "check": "5/6 recent probe runs passed",
+          "check": "6/7 recent probe runs passed",
           "ok": false
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 462 ms",
+          "check": "latest response 483 ms",
           "ok": true
         },
         {
@@ -2044,9 +2119,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:07.910Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 483,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:15.333Z",
+      "last_probe": "2026-11-30T05:30:07.910Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -2157,7 +2247,7 @@
           "dimension": "reliability",
           "points": 2,
           "max": 6,
-          "check": "latest response 3383 ms",
+          "check": "latest response 4380 ms",
           "ok": false
         },
         {
@@ -2242,21 +2332,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-09-23T21:00:23.307Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 6472,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-09-28T05:30:05.839Z",
           "pass": true,
@@ -2361,9 +2436,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:11.822Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 4380,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:19.595Z",
+      "last_probe": "2026-11-30T05:30:11.822Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -2416,11 +2506,11 @@
         "eip155:999",
         "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
       ],
-      "score": 91,
+      "score": 89,
       "score_band": "excellent",
       "dimensions": {
         "payability": 35,
-        "reliability": 16,
+        "reliability": 14,
         "interoperability": 20,
         "discoverability": 20
       },
@@ -2457,14 +2547,14 @@
           "dimension": "reliability",
           "points": 12,
           "max": 14,
-          "check": "5/6 recent probe runs passed",
+          "check": "6/7 recent probe runs passed",
           "ok": false
         },
         {
           "dimension": "reliability",
-          "points": 4,
+          "points": 2,
           "max": 6,
-          "check": "latest response 2491 ms",
+          "check": "latest response 4181 ms",
           "ok": false
         },
         {
@@ -2638,9 +2728,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:18.641Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": false,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 4181,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:25.318Z",
+      "last_probe": "2026-11-30T05:30:18.641Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -2723,14 +2828,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "5/5 recent probe runs passed",
+          "check": "6/6 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 172 ms",
+          "check": "latest response 173 ms",
           "ok": true
         },
         {
@@ -2889,9 +2994,24 @@
           "manifest_ok": false,
           "manifest_lists_route": false,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:29.174Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 173,
+          "manifest_ok": false,
+          "manifest_lists_route": false,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:33.929Z",
+      "last_probe": "2026-11-30T05:30:29.174Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -2987,7 +3107,7 @@
           "dimension": "reliability",
           "points": 4,
           "max": 6,
-          "check": "latest response 1262 ms",
+          "check": "latest response 1925 ms",
           "ok": false
         },
         {
@@ -3072,21 +3192,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-09-21T21:07:07.491Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": false,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 270,
-          "manifest_ok": false,
-          "manifest_lists_route": false,
-          "llms_ok": true
-        },
         {
           "at": "2026-09-28T05:30:03.280Z",
           "pass": true,
@@ -3191,9 +3296,24 @@
           "manifest_ok": false,
           "manifest_lists_route": false,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:02.665Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": false,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 1925,
+          "manifest_ok": false,
+          "manifest_lists_route": false,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:03.046Z",
+      "last_probe": "2026-11-30T05:30:02.665Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -3245,11 +3365,11 @@
       "networks_detected": [
         "eip155:8453"
       ],
-      "score": 44,
+      "score": 43,
       "score_band": "at-risk",
       "dimensions": {
         "payability": 15,
-        "reliability": 9,
+        "reliability": 8,
         "interoperability": 0,
         "discoverability": 20
       },
@@ -3284,16 +3404,16 @@
         },
         {
           "dimension": "reliability",
-          "points": 5,
+          "points": 4,
           "max": 14,
-          "check": "1/3 recent probe runs passed",
+          "check": "1/4 recent probe runs passed",
           "ok": false
         },
         {
           "dimension": "reliability",
           "points": 4,
           "max": 6,
-          "check": "latest response 2698 ms",
+          "check": "latest response 2196 ms",
           "ok": false
         },
         {
@@ -3353,7 +3473,7 @@
           "ok": true
         }
       ],
-      "status": "degraded",
+      "status": "delisted",
       "perfect": false,
       "forgemesh_paid": false,
       "forgemesh_paid_at": null,
@@ -3422,9 +3542,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:09.206Z",
+          "pass": false,
+          "is_402": false,
+          "envelope_valid": false,
+          "payto_match": false,
+          "header_envelope": false,
+          "body_envelope": false,
+          "x402_version_2": false,
+          "mpp_header": false,
+          "ms": 2196,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:16.473Z",
+      "last_probe": "2026-11-30T05:30:09.206Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -3502,11 +3637,11 @@
       "networks_detected": [
         "eip155:8453"
       ],
-      "score": 36,
+      "score": 35,
       "score_band": "at-risk",
       "dimensions": {
         "payability": 15,
-        "reliability": 11,
+        "reliability": 10,
         "interoperability": 0,
         "discoverability": 10
       },
@@ -3541,16 +3676,16 @@
         },
         {
           "dimension": "reliability",
-          "points": 5,
+          "points": 4,
           "max": 14,
-          "check": "3/8 recent probe runs passed",
+          "check": "2/8 recent probe runs passed",
           "ok": false
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 378 ms",
+          "check": "latest response 398 ms",
           "ok": true
         },
         {
@@ -3635,21 +3770,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-09-21T05:30:03.526Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": true,
-          "ms": 401,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-09-28T05:30:16.386Z",
           "pass": true,
@@ -3754,9 +3874,24 @@
           "manifest_ok": true,
           "manifest_lists_route": false,
           "llms_ok": true
+        },
+        {
+          "at": "2026-11-30T05:30:26.851Z",
+          "pass": false,
+          "is_402": false,
+          "envelope_valid": false,
+          "payto_match": false,
+          "header_envelope": false,
+          "body_envelope": false,
+          "x402_version_2": false,
+          "mpp_header": true,
+          "ms": 398,
+          "manifest_ok": true,
+          "manifest_lists_route": false,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-11-23T05:30:31.603Z",
+      "last_probe": "2026-11-30T05:30:26.851Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -3857,14 +3992,14 @@
           "dimension": "reliability",
           "points": 4,
           "max": 14,
-          "check": "2/7 recent probe runs passed",
+          "check": "2/8 recent probe runs passed",
           "ok": false
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 169 ms",
+          "check": "latest response 224 ms",
           "ok": true
         },
         {
@@ -4053,9 +4188,24 @@
           "manifest_ok": false,
           "manifest_lists_route": false,
           "llms_ok": false
+        },
+        {
+          "at": "2026-11-30T05:30:07.306Z",
+          "pass": false,
+          "is_402": false,
+          "envelope_valid": false,
+          "payto_match": false,
+          "header_envelope": false,
+          "body_envelope": false,
+          "x402_version_2": false,
+          "mpp_header": false,
+          "ms": 224,
+          "manifest_ok": false,
+          "manifest_lists_route": false,
+          "llms_ok": false
         }
       ],
-      "last_probe": "2026-11-23T05:30:14.753Z",
+      "last_probe": "2026-11-30T05:30:07.306Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -4115,11 +4265,11 @@
         "eip155:8453"
       ],
       "networks_detected": [],
-      "score": 25,
+      "score": 23,
       "score_band": "at-risk",
       "dimensions": {
         "payability": 15,
-        "reliability": 10,
+        "reliability": 8,
         "interoperability": 0,
         "discoverability": 0
       },
@@ -4154,16 +4304,16 @@
         },
         {
           "dimension": "reliability",
-          "points": 4,
+          "points": 2,
           "max": 14,
-          "check": "2/8 recent probe runs passed",
+          "check": "1/8 recent probe runs passed",
           "ok": false
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 104 ms",
+          "check": "latest response 158 ms",
           "ok": true
         },
         {
@@ -4248,21 +4398,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-09-23T21:00:30.712Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 835,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-09-28T05:30:14.135Z",
           "pass": true,
@@ -4367,9 +4502,24 @@
           "manifest_ok": false,
           "manifest_lists_route": false,
           "llms_ok": false
+        },
+        {
+          "at": "2026-11-30T05:30:24.558Z",
+          "pass": false,
+          "is_402": false,
+          "envelope_valid": false,
+          "payto_match": false,
+          "header_envelope": false,
+          "body_envelope": false,
+          "x402_version_2": false,
+          "mpp_header": false,
+          "ms": 158,
+          "manifest_ok": false,
+          "manifest_lists_route": false,
+          "llms_ok": false
         }
       ],
-      "last_probe": "2026-11-23T05:30:28.882Z",
+      "last_probe": "2026-11-30T05:30:24.558Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
