@@ -1,0 +1,30 @@
+{
+  "name": "Pocket Editions Receipt Check",
+  "slug": "pocket-editions-receipt-check",
+  "homepage": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-api",
+  "description": "Verify the finalized net native USDC credit for an address in one public Base transaction.",
+  "protocols": [
+    "x402"
+  ],
+  "endpoints": [
+    {
+      "url": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/v1/base-usdc-receipt?tx=0x00fed8af0bc82fba257aaf7ec7d2fd8d3130f5c96c2b31a6331baf337b0c7e1c&recipient=0x5ac9bc14376bf2727c6211960cf3cec1e2f295bd&expected=1.510068",
+      "method": "GET",
+      "price_usdc": "0.01"
+    }
+  ],
+  "nominated_endpoint": 0,
+  "payTo": "0x34B8Fd331DcE1D321A57221E17e6297096EbF31f",
+  "networks": [
+    "eip155:8453"
+  ],
+  "manifest": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/.well-known/x402",
+  "llms_txt": "https://pocket-editions-party-preview.cocobravebird.chatgpt.site/llms.txt",
+  "contact": "github:cocoBravebird",
+  "proof": {
+    "tx_hash": "0x4488a54a6b9d35fec09ddb62534177955b55acea7de25302f657d328fccd73cd",
+    "endpoint": 0,
+    "payer_kind": "customer"
+  },
+  "added_at": "2026-11-30"
+}
