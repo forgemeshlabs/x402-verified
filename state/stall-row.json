@@ -1,0 +1,170 @@
+{
+  "probes": [
+    {
+      "at": "2026-12-09T18:20:06.452Z",
+      "endpoints": [
+        {
+          "url": "https://stall-row-production.up.railway.app/v1/gas-oracle",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 554,
+          "error": null
+        },
+        {
+          "url": "https://stall-row-production.up.railway.app/v1/wallet-ping",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 504,
+          "error": null
+        },
+        {
+          "url": "https://stall-row-production.up.railway.app/v1/receipt-verify",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181",
+              "amount": "2000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 508,
+          "error": null
+        },
+        {
+          "url": "https://stall-row-production.up.railway.app/v1/tx-decoder",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 508,
+          "error": null
+        },
+        {
+          "url": "https://stall-row-production.up.railway.app/v1/wallet-snapshot",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 86,
+          "error": null
+        }
+      ],
+      "manifest_url": "https://stall-row-production.up.railway.app/.well-known/x402",
+      "manifest_ok": false,
+      "manifest_lists_route": false,
+      "llms_url": "https://stall-row-production.up.railway.app/llms.txt",
+      "llms_ok": true,
+      "is_402": true,
+      "envelope_valid": true,
+      "payto_match": true,
+      "header_envelope": true,
+      "body_envelope": true,
+      "x402_version_2": true,
+      "mpp_header": false,
+      "ms": 554,
+      "networks_detected": [
+        "eip155:8453"
+      ],
+      "pass": true
+    }
+  ],
+  "proof_check": {
+    "ok": true,
+    "reason": null,
+    "tx_hash": "0x72157027ed9e4567b8e4f90a10922e7012396d0150e8c74abd5228d7206f26c8",
+    "block": 67977385,
+    "block_time": "2026-12-09T03:10:52.000Z",
+    "amount_atomic": "1000",
+    "payer": "0xa4f183a6799f0310fccc545b07f2dcc960223de2",
+    "confirmations": 272774,
+    "checked_at": "2026-12-09T18:20:07.302Z"
+  },
+  "forgemesh_paid": null,
+  "bazaar_listed": true,
+  "status": "active"
+}
