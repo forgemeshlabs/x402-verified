@@ -1,0 +1,126 @@
+{
+  "probes": [
+    {
+      "at": "2026-12-09T18:20:03.482Z",
+      "endpoints": [
+        {
+          "url": "https://red-shape-1b3b.daviddelmoral79.workers.dev/api/v1/fast-ping",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:42161",
+              "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+              "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:137",
+              "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+              "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+              "amount": "5000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 325,
+          "error": null
+        },
+        {
+          "url": "https://red-shape-1b3b.daviddelmoral79.workers.dev/api/v1/tx-firewall",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+              "amount": "100000",
+              "maxTimeoutSeconds": 300
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:42161",
+              "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+              "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+              "amount": "100000",
+              "maxTimeoutSeconds": 300
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:137",
+              "asset": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+              "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+              "amount": "100000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 201,
+          "error": null
+        }
+      ],
+      "manifest_url": "https://red-shape-1b3b.daviddelmoral79.workers.dev/.well-known/x402",
+      "manifest_ok": true,
+      "manifest_lists_route": true,
+      "llms_url": "https://red-shape-1b3b.daviddelmoral79.workers.dev/llms.txt",
+      "llms_ok": true,
+      "is_402": true,
+      "envelope_valid": true,
+      "payto_match": true,
+      "header_envelope": true,
+      "body_envelope": true,
+      "x402_version_2": true,
+      "mpp_header": false,
+      "ms": 325,
+      "networks_detected": [
+        "eip155:8453",
+        "eip155:42161",
+        "eip155:137"
+      ],
+      "pass": true
+    }
+  ],
+  "proof_check": {
+    "ok": true,
+    "reason": null,
+    "tx_hash": "0xa6a11750f45730b1f54b87c5ce5895df5c8f6c4bbc4ef3a848ed2035902a3685",
+    "block": 65250778,
+    "block_time": "2026-12-02T19:42:11.000Z",
+    "amount_atomic": "5000",
+    "payer": "0x679ecda12e6a1f9fbe16dd91f73c43b86a1f54b2",
+    "confirmations": 2999364,
+    "checked_at": "2026-12-09T18:20:04.006Z"
+  },
+  "forgemesh_paid": null,
+  "bazaar_listed": true,
+  "status": "active"
+}
