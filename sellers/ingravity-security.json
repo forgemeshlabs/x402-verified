@@ -1,0 +1,44 @@
+{
+  "name": "Ingravity Security",
+  "slug": "ingravity-security",
+  "homepage": "https://dms1979.github.io/ingravity-security/",
+  "description": "Deterministic 5-EVM pre-flight transaction firewall, anti-drainer simulator, and sub-cent token honeypot safety gate.",
+  "protocols": [
+    "x402"
+  ],
+  "endpoints": [
+    {
+      "url": "https://red-shape-1b3b.daviddelmoral79.workers.dev/api/v1/fast-ping",
+      "method": "POST",
+      "price_usdc": "0.005",
+      "body": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "chainId": 8453
+      }
+    },
+    {
+      "url": "https://red-shape-1b3b.daviddelmoral79.workers.dev/api/v1/tx-firewall",
+      "method": "POST",
+      "price_usdc": "0.10",
+      "body": {
+        "to": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "data": "0x",
+        "chainId": 8453
+      }
+    }
+  ],
+  "nominated_endpoint": 0,
+  "payTo": "0xAA99e12320a3db0116ef56D2e19F70f6796Bad0f",
+  "networks": [
+    "eip155:8453"
+  ],
+  "manifest": "https://red-shape-1b3b.daviddelmoral79.workers.dev/.well-known/x402",
+  "llms_txt": "https://red-shape-1b3b.daviddelmoral79.workers.dev/llms.txt",
+  "contact": "github:DMS1979",
+  "proof": {
+    "tx_hash": "0xa6a11750f45730b1f54b87c5ce5895df5c8f6c4bbc4ef3a848ed2035902a3685",
+    "endpoint": 0,
+    "payer_kind": "customer"
+  },
+  "added_at": "2026-12-06"
+}
