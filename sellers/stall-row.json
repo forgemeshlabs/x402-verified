@@ -1,0 +1,63 @@
+{
+  "name": "StallRow",
+  "slug": "stall-row",
+  "homepage": "https://stall-row-production.up.railway.app",
+  "description": "A row of small x402 stalls: Base chain reads, a wallet trust verdict, fetch tools and change detection - pay-per-call USDC on Base.",
+  "protocols": [
+    "x402"
+  ],
+  "endpoints": [
+    {
+      "url": "https://stall-row-production.up.railway.app/v1/gas-oracle",
+      "method": "POST",
+      "price_usdc": "0.001",
+      "body": {}
+    },
+    {
+      "url": "https://stall-row-production.up.railway.app/v1/wallet-ping",
+      "method": "POST",
+      "price_usdc": "0.001",
+      "body": {
+        "address": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181"
+      }
+    },
+    {
+      "url": "https://stall-row-production.up.railway.app/v1/receipt-verify",
+      "method": "POST",
+      "price_usdc": "0.002",
+      "body": {
+        "tx": "0x72157027ed9e4567b8e4f90a10922e7012396d0150e8c74abd5228d7206f26c8"
+      }
+    },
+    {
+      "url": "https://stall-row-production.up.railway.app/v1/tx-decoder",
+      "method": "POST",
+      "price_usdc": "0.002",
+      "body": {
+        "tx": "0x72157027ed9e4567b8e4f90a10922e7012396d0150e8c74abd5228d7206f26c8"
+      }
+    },
+    {
+      "url": "https://stall-row-production.up.railway.app/v1/wallet-snapshot",
+      "method": "POST",
+      "price_usdc": "0.005",
+      "body": {
+        "address": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181"
+      }
+    }
+  ],
+  "nominated_endpoint": 0,
+  "payTo": "0x4e31ec77ca099fd95cbc1c4042ca26a249a38181",
+  "networks": [
+    "eip155:8453"
+  ],
+  "manifest": "https://stall-row-production.up.railway.app/.well-known/x402",
+  "llms_txt": "https://stall-row-production.up.railway.app/llms.txt",
+  "contact": "mailto:patrol@verdictrow.com",
+  "proof": {
+    "tx_hash": "0x72157027ed9e4567b8e4f90a10922e7012396d0150e8c74abd5228d7206f26c8",
+    "endpoint": 1,
+    "payer_kind": "self"
+  },
+  "added_at": "2026-12-08"
+}
