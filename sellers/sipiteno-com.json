@@ -1,0 +1,24 @@
+{
+  "name": "Sipiteno",
+  "slug": "sipiteno-com",
+  "homepage": "https://sipiteno.com",
+  "description": "Pay-per-call x402 catalog: 630+ utility and data tools (extraction, conversion, pricing economics, weather, FX) with free live previews.",
+  "protocols": ["x402"],
+  "endpoints": [
+    { "url": "https://sipiteno.com/api/x402/x402-extract-angles", "method": "GET", "price_usdc": "0.002" },
+    { "url": "https://sipiteno.com/api/x402/x402-fx", "method": "GET", "price_usdc": "0.002" },
+    { "url": "https://sipiteno.com/api/x402/weather", "method": "GET", "price_usdc": "0.050" }
+  ],
+  "nominated_endpoint": 0,
+  "payTo": "0xe30f9cf88d8aa89b7265685318a7ab085d8e4b85",
+  "networks": ["eip155:8453"],
+  "manifest": "https://sipiteno.com/.well-known/x402",
+  "llms_txt": "https://sipiteno.com/llms.txt",
+  "contact": "mailto:sales@sipiteno.com",
+  "proof": {
+    "tx_hash": "0x5fa96acff841ca01c02b5dc78cd5a093d66093801e1400ca6a2586e50fe589a6",
+    "endpoint": 0,
+    "payer_kind": "customer"
+  },
+  "added_at": "2026-12-21"
+}
