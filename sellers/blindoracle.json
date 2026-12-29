@@ -1,0 +1,30 @@
+{
+  "name": "BlindOracle",
+  "slug": "blindoracle",
+  "homepage": "https://craigmbrown.com/blindoracle/?src=forgemesh_io",
+  "description": "Counterparty-risk services for AI agents, paid per call over x402 in USDC on Base.",
+  "protocols": [
+    "x402"
+  ],
+  "endpoints": [
+    {
+      "url": "https://api.craigmbrown.com/v1/services/reputation.lookup?agent_id=blindoracle",
+      "method": "GET",
+      "price_usdc": "0.010"
+    }
+  ],
+  "nominated_endpoint": 0,
+  "payTo": "0x5E709929A4AB69eC3a8811d03417869059BC4EB9",
+  "networks": [
+    "eip155:8453"
+  ],
+  "manifest": "https://api.craigmbrown.com/.well-known/x402",
+  "llms_txt": "https://craigmbrown.com/llms.txt",
+  "contact": "mailto:oracle@send.craigmbrown.com",
+  "proof": {
+    "tx_hash": "0x6f20420e804804e4d5268636d800aa18888597696b6cc19c7c98aa9790677300",
+    "endpoint": 0,
+    "payer_kind": "self"
+  },
+  "added_at": "2026-12-29"
+}
