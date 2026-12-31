@@ -1,0 +1,143 @@
+{
+  "probes": [
+    {
+      "at": "2026-12-31T14:25:02.740Z",
+      "endpoints": [
+        {
+          "url": "https://sipiteno.com/api/x402/x402-extract-angles",
+          "method_used": "GET",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
+              "amount": "2000",
+              "maxTimeoutSeconds": 60
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:56",
+              "asset": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+              "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
+              "amount": "2000000000000000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": true,
+          "response_time_ms": 213,
+          "error": null
+        },
+        {
+          "url": "https://sipiteno.com/api/x402/x402-fx",
+          "method_used": "GET",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
+              "amount": "2000",
+              "maxTimeoutSeconds": 60
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:56",
+              "asset": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+              "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
+              "amount": "2000000000000000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": true,
+          "response_time_ms": 150,
+          "error": null
+        },
+        {
+          "url": "https://sipiteno.com/api/x402/weather",
+          "method_used": "GET",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
+              "amount": "5000",
+              "maxTimeoutSeconds": 60
+            },
+            {
+              "scheme": "exact",
+              "network": "eip155:56",
+              "asset": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+              "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
+              "amount": "5000000000000000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": true,
+          "response_time_ms": 211,
+          "error": null
+        }
+      ],
+      "manifest_url": "https://sipiteno.com/.well-known/x402",
+      "manifest_ok": false,
+      "manifest_lists_route": false,
+      "llms_url": "https://sipiteno.com/llms.txt",
+      "llms_ok": true,
+      "is_402": true,
+      "envelope_valid": true,
+      "payto_match": true,
+      "header_envelope": true,
+      "body_envelope": true,
+      "x402_version_2": true,
+      "mpp_header": true,
+      "ms": 213,
+      "networks_detected": [
+        "eip155:8453",
+        "eip155:56"
+      ],
+      "pass": true
+    }
+  ],
+  "proof_check": {
+    "ok": true,
+    "reason": null,
+    "tx_hash": "0x375346f9abf8f8f6b89d96102c2c50d8239106d9101380a6521288e7b3e60f38",
+    "block": 77517462,
+    "block_time": "2026-12-31T05:11:08.000Z",
+    "amount_atomic": "2000",
+    "payer": "0xef4864ae570bd70481279ab50c6cf69f1bd8efe3",
+    "confirmations": 166177,
+    "checked_at": "2026-12-31T14:25:03.222Z"
+  },
+  "forgemesh_paid": null,
+  "bazaar_listed": true,
+  "status": "active"
+}
