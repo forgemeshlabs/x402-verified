@@ -1,0 +1,204 @@
+{
+  "name": "Agenda Intelligence",
+  "slug": "agenda-intelligence",
+  "homepage": "https://agendamcp.dpdns.org/overview",
+  "description": "Evidence review for AI agent interactions, maritime exposure, market entry, minerals and export documentation. Human review required.",
+  "protocols": [
+    "x402"
+  ],
+  "endpoints": [
+    {
+      "url": "https://interaction-trust.agendamcp.dpdns.org/v1/agentic-interaction/trust",
+      "method": "POST",
+      "price_usdc": "0.010",
+      "body": {
+        "actor": {
+          "declared_type": "ai_agent",
+          "declared_name": "Example Shopping Agent",
+          "operator": "Example Consumer",
+          "declared_user_agent": "ExampleShoppingAgent/1.0",
+          "authentication_context": "session_cookie"
+        },
+        "target_surface": "checkout",
+        "requested_action": "complete purchase of two restricted-delivery items",
+        "asset_or_resource": "order-123",
+        "decision_stage": "pre_execution",
+        "dated_sources": [
+          {
+            "id": "ait-1",
+            "source_type": "agent_identity_claim",
+            "title": "Declared agent identity header",
+            "date": "2026-05-28"
+          }
+        ],
+        "risk_question": "Is this agent-mediated checkout ready to allow, step up, or route to human review?",
+        "requested_output": "structured_json"
+      }
+    },
+    {
+      "url": "https://gulf-maritime-exposure.agendamcp.dpdns.org/v1/gulf-maritime/exposure",
+      "method": "POST",
+      "price_usdc": "0.010",
+      "body": {
+        "vessel": {
+          "name": "Example Tanker",
+          "flag": "Panama",
+          "vessel_type": "crude oil tanker"
+        },
+        "voyage": {
+          "chokepoint": "strait_of_hormuz",
+          "origin": "undisclosed Gulf terminal",
+          "destination": "ship-to-ship area, Gulf of Oman"
+        },
+        "cargo": "crude oil",
+        "counterparties": [
+          {
+            "role": "registered_owner",
+            "name": "Example Holding Ltd",
+            "jurisdiction": "Marshall Islands"
+          },
+          {
+            "role": "insurer_or_pi_club",
+            "name": "Unknown"
+          }
+        ],
+        "exposure_facets": [
+          "iran_oil_exposure",
+          "dark_fleet_indicators",
+          "sts_transfer",
+          "insurance_or_pi_gap"
+        ],
+        "jurisdictions_in_scope": [
+          "OFAC",
+          "EU",
+          "UK_OFSI"
+        ],
+        "decision_stage": "pre_fixture",
+        "dated_sources": [
+          {
+            "id": "g1",
+            "source_type": "ais_track_record",
+            "title": "AIS track extract",
+            "date": "2026-05-28"
+          }
+        ],
+        "risk_question": "Is this Hormuz transit ready to fix, or should it be escalated before fixture?",
+        "requested_output": "structured_json"
+      }
+    },
+    {
+      "url": "https://kazakhstan-market-entry-readiness.agendamcp.dpdns.org/v1/market-entry/readiness",
+      "method": "POST",
+      "price_usdc": "0.010",
+      "body": {
+        "project_name": "Example EV distribution entry",
+        "partner_or_company": "Example Motors Ltd",
+        "market": "Kazakhstan",
+        "decision_question": "Is this entry ready for a pre-signature human review?",
+        "decision_stage": "pre_signature",
+        "supplied_sources": [
+          {
+            "id": "me-1",
+            "source_type": "user_provided_note",
+            "title": "Partner background note",
+            "date": "2026-08-01"
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://critical-minerals-due-diligence.agendamcp.dpdns.org/v1/critical-minerals/due-diligence",
+      "method": "POST",
+      "price_usdc": "0.010",
+      "body": {
+        "project_name": "Example spodumene offtake",
+        "commodity": "lithium",
+        "origin_jurisdiction": "Kazakhstan",
+        "processing_jurisdiction": "China",
+        "target_market": "eu",
+        "assessment_date": "2026-10-05",
+        "decision_question": "Which evidence must the supplier provide before offtake review?",
+        "decision_stage": "pre_offtake_agreement",
+        "assumptions": [
+          "Illustrative fictional documents; no verified supplier or legal clearance."
+        ],
+        "supplied_sources": [
+          {
+            "source_type": "mining_concession_or_license_extract",
+            "document_id": "EX-L1",
+            "title": "Illustrative concession extract",
+            "date": "2026-09-01",
+            "issuing_authority": "Example authority (fictional)",
+            "excerpt": "ILLUSTRATIVE ONLY. Example Mine holds license EX-L1 for lithium extraction in Kazakhstan until 2027-12-31.",
+            "valid_until": "2027-12-31",
+            "scope": {
+              "project_name": "Example spodumene offtake",
+              "commodity": "lithium",
+              "origin_jurisdiction": "Kazakhstan"
+            }
+          },
+          {
+            "source_type": "certified_ore_assay_report",
+            "document_id": "EX-A1",
+            "title": "Illustrative assay",
+            "date": "2026-09-02",
+            "issuing_authority": "Example laboratory (fictional)",
+            "excerpt": "ILLUSTRATIVE ONLY. Batch EX-B1 reports 5.5% Li2O; sample identity and laboratory authenticity require review.",
+            "scope": {
+              "project_name": "Example spodumene offtake",
+              "commodity": "lithium",
+              "origin_jurisdiction": "Kazakhstan"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://dual-use-technology-export.agendamcp.dpdns.org/v1/dual-use/technology-export",
+      "method": "POST",
+      "price_usdc": "0.010",
+      "body": {
+        "shipment": {
+          "hs_code": "854231",
+          "eccn": "3A001",
+          "description": "Example integrated circuits",
+          "origin": "DE",
+          "destination": "KZ",
+          "transit_countries": [
+            "TR"
+          ],
+          "end_user_sector": "civilian"
+        },
+        "dated_sources": [
+          {
+            "id": "du-1",
+            "source_type": "classification_note",
+            "title": "Exporter classification note",
+            "date": "2026-08-01"
+          },
+          {
+            "id": "du-2",
+            "source_type": "end_user_statement",
+            "title": "Signed end-user statement",
+            "date": "2026-08-02"
+          }
+        ],
+        "risk_question": "Is this file complete enough for export-control human review?"
+      }
+    }
+  ],
+  "nominated_endpoint": 1,
+  "payTo": "0x5b5296A3a7bAc0F5F096F93b60C1c121f2e5c663",
+  "networks": [
+    "eip155:8453"
+  ],
+  "manifest": "https://agendamcp.dpdns.org/.well-known/x402.json",
+  "llms_txt": "https://agendamcp.dpdns.org/llms.txt",
+  "contact": "github:vassiliylakhonin",
+  "proof": {
+    "tx_hash": "0x4f169c4a66be114ba44353e8567f0278a8d6d5e1a48c6d34729c317d44bb2420",
+    "endpoint": 0,
+    "payer_kind": "customer"
+  },
+  "added_at": "2026-12-26"
+}
