@@ -1,7 +1,7 @@
 {
   "version": 2,
   "program": "x402",
-  "generated_at": "2026-12-31T14:25:03.564Z",
+  "generated_at": "2026-12-31T17:00:07.909Z",
   "score_spec": "2.0",
   "disclaimer": "x402 Verified by ForgeMesh is an independent ForgeMesh program. It is not an x402 Foundation or Coinbase certification, endorsement, or official program. A listing records checks and a settled payment at a point in time; it is not a warranty or guarantee.",
   "marks": {
@@ -3696,14 +3696,14 @@
           "dimension": "reliability",
           "points": 14,
           "max": 14,
-          "check": "1/1 recent probe runs passed",
+          "check": "2/2 recent probe runs passed",
           "ok": true
         },
         {
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 451 ms",
+          "check": "latest response 530 ms",
           "ok": true
         },
         {
@@ -3765,10 +3765,10 @@
       ],
       "status": "active",
       "perfect": false,
-      "forgemesh_paid": false,
-      "forgemesh_paid_at": null,
-      "forgemesh_paid_tx": null,
-      "forgemesh_paid_amount_atomic": null,
+      "forgemesh_paid": true,
+      "forgemesh_paid_at": "2026-12-31T17:00:07.811Z",
+      "forgemesh_paid_tx": "0x26d6a169126c020427ca5e3fa602e4e2a2413b252eb652e3024f59dddcd8003e",
+      "forgemesh_paid_amount_atomic": "10000",
       "forgemesh_paid_stale": false,
       "proof": {
         "tx_hash": "0x4f169c4a66be114ba44353e8567f0278a8d6d5e1a48c6d34729c317d44bb2420",
@@ -3802,9 +3802,24 @@
           "manifest_ok": true,
           "manifest_lists_route": false,
           "llms_ok": true
+        },
+        {
+          "at": "2026-12-31T17:00:00.760Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": false,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 530,
+          "manifest_ok": true,
+          "manifest_lists_route": false,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-12-31T14:10:02.392Z",
+      "last_probe": "2026-12-31T17:00:00.760Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {

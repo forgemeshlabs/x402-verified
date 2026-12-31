@@ -151,6 +151,158 @@
         "eip155:8453"
       ],
       "pass": true
+    },
+    {
+      "at": "2026-12-31T17:00:00.760Z",
+      "endpoints": [
+        {
+          "url": "https://interaction-trust.agendamcp.dpdns.org/v1/agentic-interaction/trust",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": false,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x5b5296A3a7bAc0F5F096F93b60C1c121f2e5c663",
+              "amount": "10000",
+              "maxTimeoutSeconds": 120
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 530,
+          "error": null
+        },
+        {
+          "url": "https://gulf-maritime-exposure.agendamcp.dpdns.org/v1/gulf-maritime/exposure",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": false,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x5b5296A3a7bAc0F5F096F93b60C1c121f2e5c663",
+              "amount": "10000",
+              "maxTimeoutSeconds": 120
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 332,
+          "error": null
+        },
+        {
+          "url": "https://kazakhstan-market-entry-readiness.agendamcp.dpdns.org/v1/market-entry/readiness",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": false,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x5b5296A3a7bAc0F5F096F93b60C1c121f2e5c663",
+              "amount": "10000",
+              "maxTimeoutSeconds": 120
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 267,
+          "error": null
+        },
+        {
+          "url": "https://critical-minerals-due-diligence.agendamcp.dpdns.org/v1/critical-minerals/due-diligence",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": false,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x5b5296A3a7bAc0F5F096F93b60C1c121f2e5c663",
+              "amount": "10000",
+              "maxTimeoutSeconds": 120
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 264,
+          "error": null
+        },
+        {
+          "url": "https://dual-use-technology-export.agendamcp.dpdns.org/v1/dual-use/technology-export",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": false,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x5b5296A3a7bAc0F5F096F93b60C1c121f2e5c663",
+              "amount": "10000",
+              "maxTimeoutSeconds": 120
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 411,
+          "error": null
+        }
+      ],
+      "manifest_url": "https://agendamcp.dpdns.org/.well-known/x402.json",
+      "manifest_ok": true,
+      "manifest_lists_route": false,
+      "llms_url": "https://agendamcp.dpdns.org/llms.txt",
+      "llms_ok": true,
+      "is_402": true,
+      "envelope_valid": true,
+      "payto_match": true,
+      "header_envelope": true,
+      "body_envelope": false,
+      "x402_version_2": true,
+      "mpp_header": false,
+      "ms": 530,
+      "networks_detected": [
+        "eip155:8453"
+      ],
+      "pass": true
     }
   ],
   "proof_check": {
@@ -164,7 +316,16 @@
     "confirmations": 2314582,
     "checked_at": "2026-12-31T14:10:02.977Z"
   },
-  "forgemesh_paid": null,
+  "forgemesh_paid": {
+    "tx_hash": "0x26d6a169126c020427ca5e3fa602e4e2a2413b252eb652e3024f59dddcd8003e",
+    "block": 77730146,
+    "block_time": "2026-12-31T17:00:04.000Z",
+    "amount_atomic": "10000",
+    "payer": "0x4C4138cf1cB7db0A48476B2c808Cb3ce0DD1f807",
+    "paid_at": "2026-12-31T17:00:07.811Z",
+    "endpoint": 1,
+    "response_status": 200
+  },
   "bazaar_listed": false,
   "status": "active"
 }
