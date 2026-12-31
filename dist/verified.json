@@ -1,7 +1,7 @@
 {
   "version": 2,
   "program": "x402",
-  "generated_at": "2026-12-31T17:00:20.704Z",
+  "generated_at": "2026-12-31T17:00:45.248Z",
   "score_spec": "2.0",
   "disclaimer": "x402 Verified by ForgeMesh is an independent ForgeMesh program. It is not an x402 Foundation or Coinbase certification, endorsement, or official program. A listing records checks and a settled payment at a point in time; it is not a warranty or guarantee.",
   "marks": {
@@ -326,7 +326,7 @@
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 924 ms",
+          "check": "latest response 798 ms",
           "ok": true
         },
         {
@@ -388,10 +388,10 @@
       ],
       "status": "active",
       "perfect": true,
-      "forgemesh_paid": false,
-      "forgemesh_paid_at": null,
-      "forgemesh_paid_tx": null,
-      "forgemesh_paid_amount_atomic": null,
+      "forgemesh_paid": true,
+      "forgemesh_paid_at": "2026-12-31T17:00:45.063Z",
+      "forgemesh_paid_tx": "0x5c52fc9e516e1d1f172c34cb3d7d91cac59dbf1aee0dfb291c68590bb1430439",
+      "forgemesh_paid_amount_atomic": "1000",
       "forgemesh_paid_stale": false,
       "proof": {
         "tx_hash": "0x74bc1cd5fc72c304c351a021c9cb17f2779db990a148b3ae0ba6b19e0fd7982b",
@@ -411,21 +411,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-10-15T13:36:45.783Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 642,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-10-19T05:30:14.472Z",
           "pass": true,
@@ -530,9 +515,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-12-31T17:00:35.817Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 798,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-12-14T05:30:14.057Z",
+      "last_probe": "2026-12-31T17:00:35.817Z",
       "bazaar_listed": true,
       "protocol_capabilities": {
         "x402": {
@@ -2624,7 +2624,7 @@
           "dimension": "reliability",
           "points": 6,
           "max": 6,
-          "check": "latest response 221 ms",
+          "check": "latest response 582 ms",
           "ok": true
         },
         {
@@ -2709,21 +2709,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-10-10T08:30:03.226Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 605,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-10-19T05:30:06.042Z",
           "pass": true,
@@ -2828,9 +2813,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-12-31T17:00:23.545Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 582,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-12-14T05:30:06.038Z",
+      "last_probe": "2026-12-31T17:00:23.545Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
@@ -2941,7 +2941,7 @@
           "dimension": "reliability",
           "points": 2,
           "max": 6,
-          "check": "latest response 3305 ms",
+          "check": "latest response 3417 ms",
           "ok": false
         },
         {
@@ -3026,21 +3026,6 @@
       },
       "claimed": false,
       "probes": [
-        {
-          "at": "2026-10-07T19:41:00.792Z",
-          "pass": true,
-          "is_402": true,
-          "envelope_valid": true,
-          "payto_match": true,
-          "header_envelope": true,
-          "body_envelope": true,
-          "x402_version_2": true,
-          "mpp_header": false,
-          "ms": 6439,
-          "manifest_ok": true,
-          "manifest_lists_route": true,
-          "llms_ok": true
-        },
         {
           "at": "2026-10-19T05:30:07.578Z",
           "pass": true,
@@ -3145,9 +3130,24 @@
           "manifest_ok": true,
           "manifest_lists_route": true,
           "llms_ok": true
+        },
+        {
+          "at": "2026-12-31T17:00:31.088Z",
+          "pass": true,
+          "is_402": true,
+          "envelope_valid": true,
+          "payto_match": true,
+          "header_envelope": true,
+          "body_envelope": true,
+          "x402_version_2": true,
+          "mpp_header": false,
+          "ms": 3417,
+          "manifest_ok": true,
+          "manifest_lists_route": true,
+          "llms_ok": true
         }
       ],
-      "last_probe": "2026-12-14T05:30:10.409Z",
+      "last_probe": "2026-12-31T17:00:31.088Z",
       "bazaar_listed": false,
       "protocol_capabilities": {
         "x402": {
