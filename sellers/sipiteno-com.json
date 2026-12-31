@@ -10,13 +10,13 @@
     { "url": "https://sipiteno.com/api/x402/weather", "method": "GET", "price_usdc": "0.050" }
   ],
   "nominated_endpoint": 0,
-  "payTo": "0xe30f9cf88d8aa89b7265685318a7ab085d8e4b85",
+  "payTo": "0xD9F5d6c343cD83e1B35D5ae4039A1213cB9c3ef2",
   "networks": ["eip155:8453"],
   "manifest": "https://sipiteno.com/.well-known/x402",
   "llms_txt": "https://sipiteno.com/llms.txt",
   "contact": "mailto:sales@sipiteno.com",
   "proof": {
-    "tx_hash": "0x5fa96acff841ca01c02b5dc78cd5a093d66093801e1400ca6a2586e50fe589a6",
+    "tx_hash": "0x375346f9abf8f8f6b89d96102c2c50d8239106d9101380a6521288e7b3e60f38",
     "endpoint": 0,
     "payer_kind": "customer"
   },
