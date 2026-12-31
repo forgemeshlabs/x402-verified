@@ -1,54 +1,6 @@
 {
   "probes": [
     {
-      "at": "2026-10-07T19:41:14.033Z",
-      "endpoints": [
-        {
-          "url": "https://pennyregwatch.com/v1/search",
-          "method_used": "POST",
-          "reachable": true,
-          "http_status": 402,
-          "is_402": true,
-          "envelope_source": "header",
-          "header_envelope": true,
-          "body_envelope": true,
-          "envelope_valid": true,
-          "envelope_errors": [],
-          "x402_version": 2,
-          "accepts": [
-            {
-              "scheme": "exact",
-              "network": "eip155:8453",
-              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-              "payTo": "0x5deaebaf98034cc0d9abe3757a440b121c42ef0a",
-              "amount": "4000",
-              "maxTimeoutSeconds": 300
-            }
-          ],
-          "mpp_header": false,
-          "response_time_ms": 98,
-          "error": null
-        }
-      ],
-      "manifest_url": "https://pennyregwatch.com/.well-known/x402",
-      "manifest_ok": true,
-      "manifest_lists_route": true,
-      "llms_url": "https://pennyregwatch.com/llms.txt",
-      "llms_ok": true,
-      "is_402": true,
-      "envelope_valid": true,
-      "payto_match": true,
-      "header_envelope": true,
-      "body_envelope": true,
-      "x402_version_2": true,
-      "mpp_header": false,
-      "ms": 98,
-      "networks_detected": [
-        "eip155:8453"
-      ],
-      "pass": true
-    },
-    {
       "at": "2026-10-19T05:30:26.159Z",
       "endpoints": [
         {
@@ -383,6 +335,54 @@
         "eip155:8453"
       ],
       "pass": true
+    },
+    {
+      "at": "2026-12-31T17:01:02.509Z",
+      "endpoints": [
+        {
+          "url": "https://pennyregwatch.com/v1/search",
+          "method_used": "POST",
+          "reachable": true,
+          "http_status": 402,
+          "is_402": true,
+          "envelope_source": "header",
+          "header_envelope": true,
+          "body_envelope": true,
+          "envelope_valid": true,
+          "envelope_errors": [],
+          "x402_version": 2,
+          "accepts": [
+            {
+              "scheme": "exact",
+              "network": "eip155:8453",
+              "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "payTo": "0x5deaebaf98034cc0d9abe3757a440b121c42ef0a",
+              "amount": "4000",
+              "maxTimeoutSeconds": 300
+            }
+          ],
+          "mpp_header": false,
+          "response_time_ms": 157,
+          "error": null
+        }
+      ],
+      "manifest_url": "https://pennyregwatch.com/.well-known/x402",
+      "manifest_ok": true,
+      "manifest_lists_route": true,
+      "llms_url": "https://pennyregwatch.com/llms.txt",
+      "llms_ok": true,
+      "is_402": true,
+      "envelope_valid": true,
+      "payto_match": true,
+      "header_envelope": true,
+      "body_envelope": true,
+      "x402_version_2": true,
+      "mpp_header": false,
+      "ms": 157,
+      "networks_detected": [
+        "eip155:8453"
+      ],
+      "pass": true
     }
   ],
   "proof_check": {
@@ -396,7 +396,16 @@
     "confirmations": 844384,
     "checked_at": "2026-09-28T12:55:02.291Z"
   },
-  "forgemesh_paid": null,
+  "forgemesh_paid": {
+    "tx_hash": "0xf1508e8021a1959ee3546bb79086fd7c646a8d0800eb9afdb6ce15e258aef396",
+    "block": 77730448,
+    "block_time": "2026-12-31T17:01:05.000Z",
+    "amount_atomic": "4000",
+    "payer": "0x4C4138cf1cB7db0A48476B2c808Cb3ce0DD1f807",
+    "paid_at": "2026-12-31T17:01:09.470Z",
+    "endpoint": 0,
+    "response_status": 200
+  },
   "bazaar_listed": true,
   "status": "active"
 }
