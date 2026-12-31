@@ -28,7 +28,7 @@ The badge is separate cells side by side: the label, the score colored by its ba
 <!-- SELLERS:START -->
 | Seller | Score | Marks | Status | Protocols | Cheapest route | Proof | Last probe |
 |---|---|---|---|---|---|---|---|
-| [BlindOracle](https://forgemesh.io/verified/blindoracle) | 100/100 excellent | ★ | active | x402 ✓ | GET https://api.craigmbrown.com/v1/services/reputation.lookup?agent_id=blindoracle $0.010 | [tx](https://basescan.org/tx/0x6f20420e804804e4d5268636d800aa18888597696b6cc19c7c98aa9790677300) | 2026-12-31 |
+| [BlindOracle](https://forgemesh.io/verified/blindoracle) | 100/100 excellent | ★ $ | active | x402 ✓ | GET https://api.craigmbrown.com/v1/services/reputation.lookup?agent_id=blindoracle $0.010 | [tx](https://basescan.org/tx/0x6f20420e804804e4d5268636d800aa18888597696b6cc19c7c98aa9790677300) | 2026-12-31 |
 | [HumanMirror](https://forgemesh.io/verified/humanmirror) | 100/100 excellent | ★ | active | x402 ✓ | POST https://humanmirror.fr/api/machine/resolve/ $0.001 | [tx](https://basescan.org/tx/0x74bc1cd5fc72c304c351a021c9cb17f2779db990a148b3ae0ba6b19e0fd7982b) | 2026-12-14 |
 | [Ingravity Security](https://forgemesh.io/verified/ingravity-security) | 100/100 excellent | ★ | active | x402 ✓ | POST https://red-shape-1b3b.daviddelmoral79.workers.dev/api/v1/fast-ping $0.005 | [tx](https://basescan.org/tx/0xa6a11750f45730b1f54b87c5ce5895df5c8f6c4bbc4ef3a848ed2035902a3685) | 2026-12-14 |
 | [KushBitx AgentProof](https://forgemesh.io/verified/kushbitx-agentproof) | 100/100 excellent | ★ | active | x402 ✓ | GET https://kushbitx.com/api/agentproof-quick-check $0.001 | [tx](https://basescan.org/tx/0xf2a892f9d1a547e2b742e4051b8a617a69d64f171eda6aa53c39cbc1a2a7a65b) | 2026-12-14 |
